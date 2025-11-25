@@ -14,3 +14,5 @@ RemoteFunction tracking — logs invocation arguments, return values, caller inf
 Readable, consistent output — developer-focused console logs that are easy to parse.
 
 Lightweight — minimal performance impact; hooks are optimized and avoid unnecessary work.
+
+also, howd u find this? were u snooping?
