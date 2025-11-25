@@ -1,7 +1,7 @@
 # OmniSpy
 
 
-OmniSpy is a compact, reliable RemoteSpy for Roblox exploit developers. It intercepts, logs, and helps analyze calls to RemoteEvents and RemoteFunctions. OmniSpy is intentionally lightweight and focuses on compatibility with executors that expose hookfunction, hookmetamethod, or newcclosure.
+OmniSpy is a compact, reliable RemoteSpy for Roblox exploit developers that uses [ImGUI for Roblox](https://github.com/depthso/Roblox-ImGUI). It intercepts, logs, and helps analyze calls to RemoteEvents and RemoteFunctions. OmniSpy is intentionally lightweight and focuses on compatibility with executors that expose hookfunction, hookmetamethod, or newcclosure.
 
 ## 🚀 Features
 
